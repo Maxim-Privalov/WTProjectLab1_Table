@@ -1,0 +1,50 @@
+#book_table {
+    margin: 1rem;
+    display: inline-block;
+    border: 2px solid black;
+    border-spacing: 0px;
+}
+
+#book_table th {
+    text-align: center;
+    font-weight: bold;
+}
+
+#book_table th, #book_table td {
+    border: 1px solid black;
+    padding: 0.5em;
+}
+
+#book_table tbody tr:nth-child(even) {
+    background: silver;
+    border-bottom: 2px solid black !important;
+}
+
+#book_table tbody tr:nth-child(odd) {
+    background: lightgrey;
+}
+
+#main {
+    text-align: center;
+}
+
+.formContainer {
+    display: inline-block;
+    text-align: left;
+}
+
+.formStyle {
+    display: inline-block;
+}
+
+.formStyle:not(:first-child) {
+    margin-left: 4rem;
+}
+
+.formName {
+    text-align: center;
+}
+
+input.short {
+    width: 75px;
+}

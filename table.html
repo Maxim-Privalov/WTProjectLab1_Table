@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html>
+  <head> 
+    <title>Популярные книги</title>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/table.js"></script>
+    <script src="js/filter.js"></script>
+    <script src="js/sort.js"></script>
+  </head>
+  <body>
+    <header> 
+      <h4>Список книг</h4>
+    </header>
+    <nav>
+      <ul>
+        <li> <a href="index.html">Главная</a></li>
+        <li> <a href="#">Статьи</a></li>
+        <li id="selected"> <a href="table.html">Список книг</a></li>
+        <li> <a href="#">О нас</a></li>
+      </ul>
+    </nav>
+    <fieldset id="main"> 
+      <fieldset class="formContainer">
+        <form class="formStyle">
+          <legend>График</legend>
+          <p>Значение по оси OX</p>
+          <p>
+            <input type="radio" name="ox" value="Сountry">Страна
+          </p>
+          <p>
+            <input type="radio" name="ox" value="Genre">Жанр
+          </p>
+          <p>
+            <input type="radio" name="ox" value="Year">Год
+          </p>
+          <p>Значение по оси OY</p>
+          <p>
+            <input type="checkbox" name="oy" value="mincopy">Минимальное число копий
+          </p>
+          <p>
+            <input type="checkbox" name="oy" value="maxcopy">Максимальное число копий
+          </p><br>
+          <button type="button">Построить</button>
+        </form>
+      </fieldset>
+      <p>Здесь будет график</p>
+      <fieldset class="formContainer">
+        <form class="formStyle" id="filter_form">
+          <h3 class="formName">Фильтр</h3>
+          <table cellspacing="12">
+            <tr>
+              <td><label for="bookname">Название книги:</label></td>
+              <td><input type="text" name="bookname" id="bookname"></td>
+            </tr>
+            <tr>
+              <td><label for="genre">Жанр (Жанры):</label></td>
+              <td><input type="text" name="genre" id="genre"></td>
+            </tr>
+            <tr>
+              <td><label for="author">Автор:</label></td>
+              <td><input type="text" name="author" id="author"></td>
+            </tr>
+            <tr>
+              <td><label for="country">Страна:</label></td>
+              <td><input type="text" name="country" id="country"></td>
+            </tr>
+            <tr>
+              <td colspan="2"><label>Год:</label></td>
+            </tr>
+            <tr>
+              <td colspan="2">
+                <label for="year_from">от</label>
+                <input type="number" name="year_from" min="0" max="2025" class="short" id="year_from">
+                <label for="year_to">до</label>
+                <input type="number" name="year_to" min="0" max="2025" class="short" id="year_to">
+              </td>
+            </tr>
+            <tr>
+              <td colspan="2"><label>Число копий (млн.):</label></td>
+            </tr>
+            <tr>
+              <td colspan="2">
+                <label for="copy_from">от</label>
+                <input type="number" name="copy_from" min="0" class="short" id="copy_from">
+                <label for="copy_to">до</label>
+                <input type="number" name="copy_to" class="short" id="copy_to">
+              </td>
+            </tr>
+          </table>
+          <p> 
+            <input type="button" value="Найти" id="filter_btn">
+            <input type="button" value="Очистить фильтр" id="clear_filter_btn">
+          </p>
+        </form>
+        <form class="formStyle" id="sort_form">
+          <h3 class="formName">Сортировка</h3>
+          <p>Первый уровень:</p>
+          <p>
+            <select name="sortlevel1" id="sortlevel1"></select>
+            <label for="checklevel1">По убыванию?</label>
+            <input type="checkbox" name="checklevel1" id="sortlevel1_check">
+          </p>
+          <p>Второй уровень:</p>
+          <p>
+            <select name="sortlevel2" id="sortlevel2"></select>
+            <label for="checklevel2">По убыванию?</label>
+            <input type="checkbox" name="checklevel2" id="sortlevel2_check">
+          </p>
+          <p>Третий уровень:</p>
+          <p>
+            <select name="sortlevel3" id="sortlevel3"></select>
+            <label for="checklevel3">По убыванию?</label>
+            <input type="checkbox" name="checklevel3" id="sortlevel3_check">
+          </p>
+          <input type="button" value="Сортировать" id="sort_btn">
+          <input type="button" value="Снять сортировку" id="clear_sort_btn">
+        </form>
+      </fieldset>
+      <br>
+    </fieldset>
+    <footer> 
+      <hr>
+      <section align="center">
+        <p>Максим Привалов</p>
+        <p>Группа: Б9123-09.03.04 / 2</p>
+      </section>
+    </footer>
+  </body>
+</html>
